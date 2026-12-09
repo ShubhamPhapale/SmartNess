@@ -1,0 +1,25 @@
+# Secrets: real keys live here. Never commit them (.env.example is the template).
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Introspection dumps written by /request, /response, /log N. The rest of
+# .smartness/ (skills/, prompts/) is project config you may want to commit.
+.smartness/dumps/
+
+# OS noise
+.DS_Store
+
+# Scratch output from agent runs (not part of the harness)
+temp/
+notes/
+
+# Build and environment output
+build/
+dist/
+*.egg-info/
+.venv/
